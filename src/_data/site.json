@@ -81,6 +81,22 @@
         {
           "label": "Ambetter",
           "url": "/ambetter-psychiatrist-washington/"
+        },
+        {
+          "label": "Premera Blue Cross",
+          "url": "/premera-psychiatrist-washington/"
+        },
+        {
+          "label": "Regence BlueShield",
+          "url": "/regence-psychiatrist-washington/"
+        },
+        {
+          "label": "First Choice Health",
+          "url": "/first-choice-health-psychiatrist-washington/"
+        },
+        {
+          "label": "TRICARE (TriWest)",
+          "url": "/tricare-psychiatrist-washington/"
         }
       ],
       "shortLabel": "Insurance"
