@@ -24,7 +24,7 @@
           </ul>
         </li>
         {%- else %}
-        <li><a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        <li{% if item.class %} class="{{ item.class }}"{% endif %}><a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
         {%- endif %}
         {%- endfor %}
       </ul>

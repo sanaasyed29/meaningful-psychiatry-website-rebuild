@@ -786,3 +786,23 @@ ul, ol { padding-left: 1.2em; }
 .consult-steps strong { display: block; color: var(--ink); margin-bottom: 4px; }
 .consult-steps p { margin: 0; font-size: 15.5px; }
 .consult-steps a { color: var(--gold-text); font-weight: 600; white-space: nowrap; }
+
+/* ---------- Careers ---------- */
+.job-tags { list-style: none; margin: 22px 0 28px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.job-tags li { padding: 7px 16px; border: 1px solid rgba(206, 179, 100, 0.6); border-radius: 999px; color: var(--gold); font-weight: 600; font-size: 14px; letter-spacing: .03em; }
+.job-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.job-grid h2 { font-size: 26px; }
+.offer-list { list-style: none; margin: 0 auto; padding: 0; max-width: 980px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.offer-list li { display: flex; align-items: center; gap: 12px; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 22px; font-weight: 600; color: var(--ink); }
+.offer-list i { color: var(--gold-text); font-size: 20px; }
+.job-meet { margin-top: 28px; color: var(--muted); }
+.job-meet a { color: var(--gold-text); font-weight: 600; }
+.nav-hiring > a { color: var(--gold) !important; }
+@media (max-width: 760px) { .job-grid { grid-template-columns: 1fr; } .offer-list li { width: 100%; } }
+/* Nine menu items: keep labels on one line and tighten spacing on laptop widths */
+.site-nav a, .sub-toggle, .header-book { white-space: nowrap; }
+@media (min-width: 1101px) and (max-width: 1365px) {
+  .site-header__inner { gap: 12px; }
+  .site-nav a, .sub-toggle { padding: 10px 7px; font-size: 14px; gap: 4px; }
+  .header-book { padding-left: 14px; padding-right: 14px; }
+}

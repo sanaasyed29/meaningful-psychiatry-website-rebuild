@@ -126,6 +126,11 @@
     {
       "label": "Contact",
       "url": "/contact-us/"
+    },
+    {
+      "label": "We're Hiring",
+      "url": "/careers/",
+      "class": "nav-hiring"
     }
   ],
   "footerNav": [
@@ -156,6 +161,10 @@
     {
       "label": "Contact",
       "url": "/contact-us/"
+    },
+    {
+      "label": "Careers",
+      "url": "/careers/"
     },
     {
       "label": "For Patients",
@@ -227,5 +236,9 @@
     "opens": "10:00",
     "closes": "18:00"
   },
-  "inPersonNote": "In-person visits with Dr. Badeea Qureshi on the Eastside are available on a case-by-case basis. Ask our care coordinator when you reach out."
+  "inPersonNote": "In-person visits with Dr. Badeea Qureshi on the Eastside are available on a case-by-case basis. Ask our care coordinator when you reach out.",
+  "careers": {
+    "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc32AYgjMxiKBDABs9K5mHkaQdUs7iZ_kgEDl6U7M6HVT7QtA/viewform",
+    "datePosted": "2026-11-30"
+  }
 }
