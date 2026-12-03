@@ -31,6 +31,7 @@ export default {
   availableService: [
     { "@type": "MedicalTherapy", name: "Medication management" },
     { "@type": "MedicalTherapy", name: "Psychotherapy" },
+    { "@type": "MedicalTherapy", name: "Outpatient care for stable substance use disorders" },
   ],
   sameAs: [site.social.facebook, site.social.instagram, site.profiles.psychologyToday, site.profiles.webmd],
   employee: [

@@ -16,6 +16,10 @@
     "answer": "<p>Most appointments are by secure video. In-person visits with Dr. Badeea Qureshi on the Eastside are available on a case-by-case basis. Call or text 425-272-5931, or mention it when you reach out, and our care coordinator will let you know what's possible.</p>"
   },
   {
+    "question": "Do you treat addiction or substance use disorders?",
+    "answer": "<p>Yes, for stable substance use disorders in an outpatient setting. As a telehealth practice, we focus on long-term care for addictions that are fairly stable, often alongside related conditions like anxiety, depression, or ADHD.</p><p>We are not a methadone clinic, and we do not provide detox, withdrawal management, or other acute or urgent addiction care. If you need that level of care, call the Washington Recovery Help Line at 1-866-789-1511 (24/7) to find services near you. If you're in danger or having severe withdrawal symptoms, call 911 or go to the nearest emergency room.</p>"
+  },
+  {
     "question": "How do I schedule an appointment?",
     "answer": "<p>You can schedule an appointment by calling our office, sending an email, or using our online scheduling tool available on our website. Our admin will help you to schedule your first intake appointment, after you complete your onboarding paperwork.</p>"
   },

@@ -806,3 +806,16 @@ ul, ol { padding-left: 1.2em; }
   .site-nav a, .sub-toggle { padding: 10px 7px; font-size: 14px; gap: 4px; }
   .header-book { padding-left: 14px; padding-right: 14px; }
 }
+
+/* ---------- Substance use scope (Our Services) ---------- */
+.scope-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.scope { border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); background: var(--white); box-shadow: var(--shadow); }
+.scope h3 { display: flex; align-items: center; gap: 10px; font-size: 20px; margin: 0 0 12px; }
+.scope--yes h3 i { color: #2e9e63; }
+.scope--no h3 i { color: #b3412f; }
+.scope ul { margin: 0; padding-left: 1.2em; }
+.scope li { margin-bottom: 8px; }
+.scope-help { display: flex; gap: 12px; align-items: flex-start; margin: 24px 0 0; padding: 16px 20px; border-radius: var(--radius); background: var(--cream); border: 1px solid var(--line); }
+.scope-help > i { color: var(--gold-text); font-size: 20px; margin-top: 3px; }
+.scope-help a { color: var(--gold-text); font-weight: 600; white-space: nowrap; }
+@media (max-width: 760px) { .scope-grid { grid-template-columns: 1fr; } }

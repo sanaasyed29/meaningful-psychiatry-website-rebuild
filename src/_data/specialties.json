@@ -70,6 +70,11 @@
     "icon": "fa-solid fa-users"
   },
   {
+    "title": "Stable Substance Use Disorders",
+    "text": "Long-term outpatient care for substance use disorders that are stable, often alongside related conditions like anxiety or depression. We are not a methadone clinic and do not provide detox or acute care.",
+    "icon": "fa-solid fa-hand-holding-heart"
+  },
+  {
     "title": "Adjustment Disorder and Grief",
     "text": "A short-term condition that occurs when an individual struggles to cope with a significant life change or stressor, leading to emotional or behavioral symptoms.",
     "icon": "fa-solid fa-heart-broken"
