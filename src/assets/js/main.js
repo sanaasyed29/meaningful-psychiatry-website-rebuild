@@ -122,7 +122,7 @@ document.querySelectorAll(".wa-map").forEach((map) => {
       if (active) active.classList.remove("is-active");
       active = county;
       county.classList.add("is-active");
-      status.innerHTML = `<i class="fa-solid fa-map" aria-hidden="true"></i> <strong>${county.dataset.county}</strong>: we see patients here by secure video.`;
+      status.innerHTML = `<i class="fa-solid fa-map" aria-hidden="true"></i> <strong>${county.dataset.county}</strong>: ${county.dataset.note || "we see patients here by secure video"}.`;
     };
     county.addEventListener("mouseenter", pick);
     county.addEventListener("click", pick);

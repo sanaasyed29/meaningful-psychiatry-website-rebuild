@@ -822,3 +822,16 @@ ul, ol { padding-left: 1.2em; }
 .condition__link { display: inline-block; margin-top: 8px; color: var(--gold); font-weight: 600; font-size: 15px; }
 .condition .condition__link i { display: inline; width: auto; height: auto; padding: 0; margin: 0 0 0 4px; background: none; border-radius: 0; font-size: 13px; color: inherit; flex: none; }
 .wa-map--state { grid-template-columns: 1fr; max-width: 880px; margin: 0 auto; }
+/* Eastside in-person area on the Washington map */
+.wa-eastside__area { fill: #2e9e63; fill-opacity: .8; stroke: #17553a; stroke-width: 1.5; vector-effect: non-scaling-stroke; cursor: pointer; }
+.wa-map__main .wa-eastside__area:hover, .wa-eastside__area.is-active { fill: #2e9e63; fill-opacity: 1; }
+.wa-eastside__label { pointer-events: none; }
+.wa-eastside__label line { stroke: #17553a; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.wa-eastside__label rect { fill: #17553a; }
+.wa-eastside__label text { fill: #fff; font-family: var(--font-body, Roboto, sans-serif); font-weight: 700; font-size: 15px; text-anchor: middle; }
+.wa-key { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; }
+.wa-key li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink); font-size: 15px; }
+.wa-key__swatch { flex: 0 0 18px; height: 18px; border-radius: 4px; margin-top: 2px; }
+.wa-key__swatch--tele { background: var(--gold-soft); border: 1px solid var(--gold-text); }
+.wa-key__swatch--inperson { background: #2e9e63; border: 1px solid #17553a; }
+.wa-map figcaption { display: block; }
