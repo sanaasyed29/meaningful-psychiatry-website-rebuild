@@ -149,9 +149,9 @@ bodyClass: home
     <div class="conditions-mini">
       <h3>Conditions we treat</h3>
       <ul class="tag-list">
-        {%- set common = ["Anxiety & Panic Disorders", "Depressive Disorders", "Neurodevelopmental Disorders", "Bipolar and Related Disorders", "PTSD and Trauma/Stressor Related Disorders", "Obsessive Compulsive and Related Disorders", "Sleep-Wake Disorders", "Stable Substance Use Disorders", "Adjustment Disorder and Grief"] %}
+        {%- set common = ["Anxiety & Panic Disorders", "Depressive Disorders", "ADHD & Neurodevelopmental Disorders", "Bipolar and Related Disorders", "PTSD and Trauma/Stressor Related Disorders", "Obsessive Compulsive and Related Disorders", "Sleep-Wake Disorders", "Stable Substance Use Disorders", "Adjustment Disorder and Grief"] %}
         {%- for s in specialties %}
-        <li{% if s.title not in common %} class="tag-list__extra"{% endif %}><a href="/our-services/#conditions">{{ s.title }}</a></li>
+        <li{% if s.title not in common %} class="tag-list__extra"{% endif %}><a href="{{ s.link or '/our-services/#conditions' }}">{{ s.title }}</a></li>
         {%- endfor %}
         <li class="tag-list__all"><a href="/our-services/#conditions">See all conditions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
       </ul>

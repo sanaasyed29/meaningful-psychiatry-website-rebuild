@@ -82,6 +82,7 @@ description: "Psychiatric medication management and psychotherapy for children, 
         <div>
           <h3>{{ s.title }}</h3>
           <p>{{ s.text }}</p>
+          {%- if s.link %}<a href="{{ s.link }}" class="condition__link">Learn about ADHD evaluation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>{% endif %}
         </div>
       </div>
       {%- endfor %}

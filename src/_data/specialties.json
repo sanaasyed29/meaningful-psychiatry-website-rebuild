@@ -55,9 +55,10 @@
     "icon": "fa-solid fa-bed"
   },
   {
-    "title": "Neurodevelopmental Disorders",
-    "text": "Disorders that begin in childhood, affecting brain development and leading to developmental deficits in personal, social, academic, or occupational functioning.",
-    "icon": "fa-solid fa-briefcase-medical"
+    "title": "ADHD & Neurodevelopmental Disorders",
+    "text": "Including ADHD evaluation and treatment for children (8+), teens, and adults, along with other conditions that begin in childhood and affect focus, learning, and day-to-day functioning at school, work, or home.",
+    "icon": "fa-solid fa-briefcase-medical",
+    "link": "/adhd-testing-psychiatrist-bellevue-kirkland-issaquah/"
   },
   {
     "title": "Neurocognitive Disorders",
