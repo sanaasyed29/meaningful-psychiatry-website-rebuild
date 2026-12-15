@@ -89,7 +89,7 @@ state_pins = []
 for n, lat, lon, east, link in cities:
     if east and n not in ("Sammamish", "Seattle"): continue
     x, y = xy(lon, lat)
-    state_pins.append(pin(n, x, y, 7, 17, n == "Sammamish", link, 0))
+    state_pins.append(pin(n, x, y, 7, 17, False, link, 0))
 # Inset box around the Eastside
 x0, y0 = xy(-122.42, 47.74); x1, y1 = xy(-121.95, 47.44)
 inset_rect = f'<rect class="wa-inset-box" x="{x0:.1f}" y="{y0:.1f}" width="{x1-x0:.1f}" height="{y1-y0:.1f}" rx="3"/>'
@@ -101,7 +101,7 @@ zoom_pins = []
 for n, lat, lon, east, link in cities:
     if not east: continue
     x, y = xy(lon, lat)
-    zoom_pins.append(pin(n, x, y, round(zr, 2), round(zw / 26, 2), n == "Sammamish", link, 0))
+    zoom_pins.append(pin(n, x, y, round(zr, 2), round(zw / 26, 2), False, link, 0))
 
 svg_state = (f'<svg class="wa-map__svg" viewBox="0 0 {W:.0f} {H:.0f}" role="group" aria-labelledby="wa-map-title">'
   f'<title id="wa-map-title">Map of Washington State showing communities we serve by telehealth</title>'
@@ -118,6 +118,6 @@ with open(out, "w") as f:
     f.write('<div class="wa-map">\n  <figure class="wa-map__main">\n    ' + svg_state +
             '\n    <p class="wa-map__status" aria-live="polite">Hover or tap a county or pin to see its name.</p>\n    <figcaption>All 39 counties are shaded because we see patients anywhere in Washington.</figcaption>\n  </figure>\n'
             '  <figure class="wa-map__zoom">\n    <p class="wa-map__zoom-label">Seattle &amp; the Eastside, up close</p>\n    ' + svg_zoom +
-            '\n    <figcaption><span class="wa-legend wa-legend--home"></span> Our home base in Sammamish</figcaption>\n  </figure>\n</div>\n')
+            '\n  </figure>\n</div>\n')
 json.dump({"state": names_state, "east": names_east}, open(out + ".names.json", "w"))
 print(f"W={W} H={H:.0f} path={len(path)} chars")

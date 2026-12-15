@@ -37,17 +37,6 @@
         {
           "label": "Services",
           "url": "/our-services/"
-        }
-      ],
-      "shortLabel": "About"
-    },
-    {
-      "label": "Areas We Serve",
-      "shortLabel": "Areas We Serve",
-      "children": [
-        {
-          "label": "Washington Service Map",
-          "url": "/areas-we-serve/"
         },
         {
           "label": "Transferring Your Care",
@@ -65,7 +54,12 @@
           "label": "Depression Treatment",
           "url": "/depression-treatment-bellevue-renton/"
         }
-      ]
+      ],
+      "shortLabel": "About"
+    },
+    {
+      "label": "Areas We Serve",
+      "url": "/areas-we-serve/"
     },
     {
       "label": "Insurance & Mental Health Care in Washington",
