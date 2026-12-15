@@ -70,9 +70,10 @@ Netlify or Cloudflare Pages:
 
 ## Forms and booking
 
-Booking links (Osmind self-scheduling): Francis `bookingUrl` (provider 17069373) and
-Dr. Qureshi `qureshiBookingUrl` (provider 15452809). The general "Book Now" buttons open
-the booking section on the Contact page, where patients pick a provider.
+Booking links (Osmind self-scheduling): Francis `bookingUrl` (provider 17069373). Dr. Qureshi
+is scheduled by phone through the office, so `qureshiBookingUrl` is empty and her buttons read
+"Call 425-272-5931". The general "Book Now" buttons open a pop-up that asks how the patient
+will pay (insurance: Francis's Osmind calendar; private pay: call the office).
 
 All booking buttons are decided in `src/_data/booking.js` from the links in `site.json`.
 `masterBookingUrl` is the practice-wide Osmind scheduling page; when it is set, both
@@ -83,14 +84,12 @@ for existing patients and staff.
 There is no contact form: patients book and complete intake in Osmind (HIPAA-compliant),
 so no health information passes through the website. The booking panel lives in
 `src/_includes/partials/booking-card.njk`; links come from `bookingUrl`, `portalUrl` and
-`phone` in `site.json`. When Dr. Qureshi has her own Osmind booking link, paste it into
-`qureshiBookingUrl` in `site.json` and her "Call or text to schedule" buttons become
+`phone` in `site.json`. To let patients book Dr. Qureshi online again, paste her Osmind link
+(provider 15452809) into `qureshiBookingUrl` and her call buttons become
 "Book with Dr. Qureshi" buttons automatically.
 
-To offer a request form instead (a Google Form created in the practice's Google Workspace
-account, which is covered by the practice's HIPAA BAA), paste its link into
-`inquiryFormUrl`. Her buttons then read "Request an Appointment" and the booking panel
-mentions the form. A booking link takes priority over the form when both are set.
+`inquiryFormUrl` is the free-consult request form (a Google Form in the practice's Google
+Workspace account, covered by the practice's HIPAA BAA), embedded on the Contact page.
 
 The only form left is the newsletter sign-up (email address only), handled by Netlify
 Forms under the form name `newsletter`.
