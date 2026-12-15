@@ -18,7 +18,7 @@ if (site.qureshiBookingUrl) {
   qureshi = { kind: "book", url: master, label: "Book with Dr. Qureshi", hint: "Badeea Qureshi" };
 } else {
   // No online booking for Dr. Qureshi: patients call the office to schedule with her.
-  qureshi = { kind: "phone", url: site.phoneLink, label: `Call ${site.phone}`, hint: "" };
+  qureshi = { kind: "phone", url: site.phoneLink, label: `Call or Text ${site.phone}`, hint: "" };
 }
 
 // General "Book Now" buttons open the booking section where patients pick a provider.

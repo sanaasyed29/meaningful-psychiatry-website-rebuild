@@ -72,7 +72,7 @@ Netlify or Cloudflare Pages:
 
 Booking links (Osmind self-scheduling): Francis `bookingUrl` (provider 17069373). Dr. Qureshi
 is scheduled by phone through the office, so `qureshiBookingUrl` is empty and her buttons read
-"Call 425-272-5931". The general "Book Now" buttons open a pop-up that asks how the patient
+"Call or Text 425-272-5931". The general "Book Now" buttons open a pop-up that asks how the patient
 will pay (insurance: Francis's Osmind calendar; private pay: call the office).
 
 All booking buttons are decided in `src/_data/booking.js` from the links in `site.json`.
